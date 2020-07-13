@@ -1,9 +1,8 @@
 ### Attack
-Spear enemies will attack for 1 damage each time they hit the player.
+Spear will attack for 1 damage
 
-### Health
-Spear enemies will have 3 health.
-
+### Quick-Attack
+Spear quick attack will hit in a combo of 3 directly infront of the player, the third attack 
 ### Movement
 Spear enemies will move at a speed of 1
 
