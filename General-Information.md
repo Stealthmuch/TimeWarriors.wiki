@@ -1,0 +1,1 @@
+No jumping. Quick attack, Special attack, Block and Dash/dodge. Throw will be done by holding the quick attack button then letting go. Dash by holding attack and letting go once you have chosen the distance
