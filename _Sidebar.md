@@ -1,4 +1,4 @@
-### [[Gladiators|home]]
+### [[Time Warriors|home]]
 
 * [[Home]]
 * [[The Team]]
