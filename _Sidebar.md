@@ -15,6 +15,8 @@
   * [[Animation]]  
 
 * [[Machinery]]
+     * [[Enemies]]
+     * [[[Sword]]]
      * [[Mechanics]]
      * [[Player Mechanics]]
      * [[Weapons]]
