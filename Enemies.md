@@ -1,6 +1,8 @@
 ### Health
 All Enemies will have a health bar that varies depending on the difficulty of the enemy
 
+### Movement
+All Enemies will have some form of mobility that they can use to help defeat the player
 
 ### Attack
 All Enemies will have some form of attack that they can do which will do a set amount of Damage to the player if they are hit
