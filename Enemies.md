@@ -16,5 +16,8 @@ Some enemies will have attacks that only do damage to the player if they are in 
 ### Knock-back
 Some enemies will have the ability to knock the player back
 
+### Ranged attack
+Different enemies will have different distances that they can attack from
+
 ### Ranged Attack
 Some enemies will be able to do damage from a distance
