@@ -1,11 +1,11 @@
-### Attack
-Sword enemies will attack with a sword for 1 damage each hit
+### Quick Attack
+Sword will attack for 1 damage each hit, it will hit in a combo of 3, the third hit will do more damage and have a slight knockback to a range in front of the player
 
-### Movement
-Sword enemies will move at a speed of 1
+### Charge attack
+Holding right click with the sword will charge up a lunge attack which will dash forward and hit with the sword
 
-### AI
-Sword enemies will run towards the player, circle around the player and then attack
+### Special attack
+Don't know?
 
-### Health
-Sword enemies will have 3 Health (3 hits with sword to kill)
+### Parry
+Swords will have the ability to parry attacks only, no blocking
